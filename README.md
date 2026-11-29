@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Push   femboyisp/milton-packages       │ │ Cmt5443 Iss375        │
-> │ Create femboyisp/milton-packages       │ │ PRs445 Rpo 39         │
-> │ Create femboyisp/milton-packages       │ │ Contrib     15        │
+> │ Create femboyisp/milton-packages       │ │ Cmt5444 Iss378        │
+> │ Push   femboyisp/milton-packages       │ │ PRs445 Rpo 39         │
+> │ Issues femboyisp/yip                   │ │ Contrib     15        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
