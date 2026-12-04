@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Issues femboyisp/yip                   │ │ Cmt5488 Iss402        │
-> │ Issues femboyisp/yip                   │ │ PRs479 Rpo 39         │
+> │ Push   femboyisp/yip                   │ │ Cmt5488 Iss404        │
+> │ PullRequest femboyisp/yip              │ │ PRs480 Rpo 39         │
 > │ Issues femboyisp/yip                   │ │ Contrib     15        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
