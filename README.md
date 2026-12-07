@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ PullRequest femboyisp/yip              │ │ Cmt5495 Iss481        │
-> │ Push   femboyisp/yip                   │ │ PRs508 Rpo 39         │
-> │ Issues femboyisp/yip-client            │ │ Contrib     16        │
+> │ Create femboyisp/yip                   │ │ Cmt5495 Iss481        │
+> │ PullRequest femboyisp/yip              │ │ PRs509 Rpo 39         │
+> │ Push   femboyisp/yip-client            │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
