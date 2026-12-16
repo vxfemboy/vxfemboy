@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Fork   atoonk/teraplane                │ │ Cmt6513 Iss521        │
+> │ Issues femboyisp/yip                   │ │ Cmt6519 Iss521        │
 > │ PullRequest femboyisp/yip              │ │ PRs547 Rpo 40         │
-> │ Watch  atoonk/teraplane                │ │ Contrib     16        │
+> │ Push   femboyisp/yip                   │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
