@@ -32,7 +32,7 @@
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
 > │ Push   femboyisp/yip                   │ │ Cmt6538 Iss529        │
-> │ Delete femboyisp/yip                   │ │ PRs565 Rpo 40         │
-> │ Push   femboyisp/yip-client            │ │ Contrib     16        │
+> │ Create femboyisp/yip                   │ │ PRs568 Rpo 40         │
+> │ Push   femboyisp/yip                   │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
