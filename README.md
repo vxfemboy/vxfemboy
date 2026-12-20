@@ -33,6 +33,6 @@
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
 > │ Push   femboyisp/yip                   │ │ Cmt6556 Iss561        │
 > │ Push   femboyisp/yip                   │ │ PRs600 Rpo 40         │
-> │ Push   vxfemboy/teraplane              │ │ Contrib     16        │
+> │ Delete vxfemboy/zoa.sh                 │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
