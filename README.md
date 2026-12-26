@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Watch  trezor/trezord-go               │ │ Cmt6734 Iss595        │
-> │ Watch  huami1314/mloc                  │ │ PRs649 Rpo 40         │
-> │ Watch  lance0/slash                    │ │ Contrib     16        │
+> │ Push   femboyisp/yip                   │ │ Cmt6735 Iss597        │
+> │ PullRequest femboyisp/yip              │ │ PRs649 Rpo 40         │
+> │ IssueComment femboyisp/yip             │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
