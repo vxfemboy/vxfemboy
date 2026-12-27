@@ -19,7 +19,7 @@
 >  Software may be potentially hazardous. Explore at your own risk.
 >
 >                           ,     ┌ Followers ──┐ ┌ Stars ───────┐    /\___/\
->   ,-.       _,---._ __  / \     │     275     │ │     1355     │    )     (
+>   ,-.       _,---._ __  / \     │     275     │ │     1356     │    )     (
 >  /  )    .-'       `./ /   \    └─────────────┘ └──────────────┘    =\   /=
 > (  (   ,'            `/    /|   ┌ Languages ───────────────────┐    )   (
 >  \  `-'             \'\   / |   │ C          ███████▒░░  71.7% │   /     \
@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ PullRequest femboyisp/yip              │ │ Cmt6737 Iss597        │
-> │ Delete femboyisp/yip                   │ │ PRs651 Rpo 40         │
-> │ Watch  Psy-Fer/hyalite                 │ │ Contrib     16        │
+> │ PullRequest femboyisp/yip-client       │ │ Cmt6738 Iss597        │
+> │ PullRequest femboyisp/yip-client       │ │ PRs654 Rpo 40         │
+> │ PullRequest femboyisp/yip-client       │ │ Contrib     16        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
