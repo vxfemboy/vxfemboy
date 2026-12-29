@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Push   yungSNAT/yip                    │ │ Cmt5853 Iss602        │
-> │ Push   femboyisp/yip                   │ │ PRs678 Rpo 40         │
-> │ Create femboyisp/yip                   │ │ Contrib     17        │
+> │ Push   femboyisp/yip                   │ │ Cmt5853 Iss602        │
+> │ PullRequest femboyisp/yip              │ │ PRs688 Rpo 40         │
+> │ PullRequest femboyisp/yip              │ │ Contrib     17        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
