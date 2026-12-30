@@ -31,8 +31,8 @@
 >   )  |  \  `.___________|/      └──────────────────────────────┘     //
 >   `--'   `--'                                                       ((
 > ┌ Activity ──────────────────────────────┐ ┌ Stats ────────────────┐ \)
-> │ Push   femboyisp/yip                   │ │ Cmt5854 Iss602        │
+> │ Push   femboyisp/yip-client            │ │ Cmt5855 Iss602        │
 > │ Push   femboyisp/yip                   │ │ PRs689 Rpo 40         │
-> │ Watch  dstadulis/morris_worm_sourc...  │ │ Contrib     17        │
+> │ Push   femboyisp/yip                   │ │ Contrib     17        │
 > └────────────────────────────────────────┘ └───────────────────────┘
 > ```
